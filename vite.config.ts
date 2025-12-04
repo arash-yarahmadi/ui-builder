@@ -6,7 +6,7 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), "");
 
   return {
-    base: env.VITE_APP_PUBLIC_URL || "/ui-builder",
+    base: env.VITE_APP_PUBLIC_URL,
     plugins: [react()],
   };
 });
